@@ -1,2 +1,2 @@
-{"m.homeserver": {"base_url": "https://occiderunt.dev"}}
+{"m.homeserver": {"base_url": "https://occiderunt.dev"} "org.matrix.msc4143.rtc_foci": [{"type": "livekit","livekit_service_url": "https://matrix-rtc.occiderunt.dev"}]}
 
